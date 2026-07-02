@@ -10,7 +10,7 @@ import (
 	"github.com/jessevdk/go-flags"
 	"github.com/monochromegane/conflag"
 	"github.com/monochromegane/go-home"
-	"github.com/monochromegane/terminal"
+	"github.com/poolsideai/the_platinum_searcher/terminal"
 )
 
 const version = "2.2.0"
