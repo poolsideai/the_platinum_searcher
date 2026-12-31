@@ -1,8 +1,6 @@
 module github.com/poolsideai/the_platinum_searcher
 
-go 1.23.0
-
-toolchain go1.23.2
+go 1.25.0
 
 require (
 	github.com/jessevdk/go-flags v1.6.1
@@ -11,7 +9,7 @@ require (
 	github.com/monochromegane/go-home v0.0.0-20151024104835-25d9dda59392
 	github.com/monochromegane/terminal v0.0.0-20161222050454-9bc47e2707d9
 	github.com/shiena/ansicolor v0.0.0-20230509054315-a9deabde6e02
-	golang.org/x/text v0.28.0
+	golang.org/x/text v0.39.0
 )
 
 require (
